@@ -1,0 +1,14 @@
+/* src/components/Features.css */
+.features {
+    display: flex;
+    justify-content: space-around;
+    margin: 40px 0;
+}
+
+.feature-card {
+    background: #f8f8f8;
+    padding: 20px 40px;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: bold;
+}

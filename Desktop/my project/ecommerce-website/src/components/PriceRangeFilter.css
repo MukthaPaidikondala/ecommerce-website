@@ -1,0 +1,14 @@
+.price-range-filter {
+    padding: 10px;
+    background-color: #f8f8f8;
+    border: 1px solid #ddd;
+    margin-bottom: 20px;
+}
+
+.price-range-filter h3 {
+    margin-bottom: 10px;
+}
+
+.price-range-filter input[type="range"] {
+    width: 100%;
+}

@@ -1,0 +1,16 @@
+/* src/components/Categories.css */
+.categories {
+    display: flex;
+    justify-content: space-around;
+    margin: 20px 0;
+}
+
+.category-card {
+    padding: 40px 20px;
+    background: #f0f0f0;
+    text-align: center;
+    cursor: pointer;
+    border-radius: 8px;
+    flex: 1;
+    margin: 0 10px;
+}
